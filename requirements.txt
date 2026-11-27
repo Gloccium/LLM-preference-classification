@@ -1,0 +1,14 @@
+torch
+transformers
+datasets
+accelerate
+peft
+sentencepiece
+protobuf
+numpy
+pandas
+scikit-learn
+matplotlib
+tqdm
+jupyter
+kaggle
